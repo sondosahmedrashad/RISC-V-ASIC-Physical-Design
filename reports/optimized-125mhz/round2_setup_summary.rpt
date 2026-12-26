@@ -1,0 +1,251 @@
+report_global_timing
+****************************************
+Report : global_timing
+	-format { narrow }
+Design : riscv_core
+Version: K-2015.06
+Date   : Sat Dec 26 04:28:54 2026
+****************************************
+
+No setup violations found.
+
+No hold violations found.
+1
+report_analysis_coverage
+****************************************
+Report : analysis_coverage
+Design : riscv_core
+Version: K-2015.06
+Date   : Sat Dec 26 04:28:54 2026
+****************************************
+
+Type of Check         Total              Met         Violated         Untested
+--------------------------------------------------------------------------------
+setup                  2490      2485 (100%)         0 (  0%)         5 (  0%)
+hold                   2490      2485 (100%)         0 (  0%)         5 (  0%)
+recovery               2354      2354 (100%)         0 (  0%)         0 (  0%)
+removal                2354      2354 (100%)         0 (  0%)         0 (  0%)
+min_pulse_width        7062      4708 ( 67%)         0 (  0%)      2354 ( 33%)
+out_setup               118       117 ( 99%)         0 (  0%)         1 (  1%)
+out_hold                118       117 ( 99%)         0 (  0%)         1 (  1%)
+--------------------------------------------------------------------------------
+All Checks            16986     14620 ( 86%)         0 (  0%)      2366 ( 14%)
+
+1
+report_annotated_parasitics
+****************************************
+Report : annotated_parasitics
+	-check
+	-internal_nets
+	-boundary_nets
+Design : riscv_core
+Version: K-2015.06
+Date   : Sat Dec 26 04:28:54 2026
+****************************************
+
+                    |         |         |         |   RC    |   Not   |
+Net Type            |  Total  | Lumped  |  RC pi  | network |Annotated|
+--------------------+---------+---------+---------+---------+---------+
+Internal nets       |         |         |         |         |         |
+  - Pin to pin nets |   25126 |       0 |       0 |   25126 |       0 |
+  - Driverless nets |     677 |       0 |       0 |       0 |     677 |
+  - Loadless nets   |       2 |       0 |       0 |       0 |       2 |
+--------------------+---------+---------+---------+---------+---------+
+Boundary/port nets  |         |         |         |         |         |
+  - Pin to pin nets |     265 |       0 |       0 |     265 |       0 |
+  - Driverless nets |       1 |       0 |       0 |       0 |       1 |
+  - Loadless nets   |       0 |       0 |       0 |       0 |       0 |
+--------------------+---------+---------+---------+---------+---------+
+                    |   26071 |       0 |       0 |   25391 |     680 |
+
+1
+puts "===== SETUP SLACK ====="
+===== SETUP SLACK =====
+report_timing -delay_type max -significant_digits 6
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : riscv_core
+Version: K-2015.06
+Date   : Sat Dec 26 04:28:54 2026
+****************************************
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+               (input port clocked by sys_clk)
+  Endpoint: mem_i_rd_o (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock sys_clk (rise edge)                           0.000000   0.000000
+  clock network delay (propagated)                    0.000000   0.000000
+  input external delay                                2.000000   2.000000 f
+  mem_d_resp_tag_i[7] (in)                            0.000000 & 2.000000 f
+  u_arb/U107/ZN (NAND3_X1)                            0.055298 & 2.055298 r
+  u_arb/U106/ZN (INV_X1)                              0.008564 & 2.063861 f
+  u_arb/U104/ZN (NOR2_X1)                             0.026855 & 2.090716 r
+  u_lsu/U442/ZN (NAND2_X1)                            0.027519 & 2.118236 f
+  u_lsu/U5/ZN (INV_X2)                                0.023376 & 2.141611 r
+  u_lsu/U109/ZN (AND2_X1)                             0.073154 & 2.214766 r
+  u_decode/U970/ZN (INV_X1)                           0.038332 & 2.253097 f
+  u_decode/U1076/ZN (OAI22_X1)                        0.023871 & 2.276968 r
+  u_decode/U1080/ZN (NAND3_X1)                        0.018615 & 2.295583 f
+  u_decode/U1083/ZN (NOR3_X2)                         0.056401 & 2.351984 r
+  u_decode/U150/ZN (NAND3_X4)                         0.078537 & 2.430521 f
+  u_decode/U203/ZN (OAI221_X2)                        0.054581 & 2.485102 r
+  U173/Z (BUF_X4)                                     0.026243 & 2.511345 r
+  U174/ZN (INV_X8)                                    0.047411 & 2.558756 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                0.035324 & 2.594080 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                0.021869 & 2.615949 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)               0.016934 & 2.632884 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                 0.029393 & 2.662277 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)               0.027627 & 2.689903 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                0.022674 & 2.712577 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)               0.018568 & 2.731145 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                 0.029630 & 2.760774 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)               0.027604 & 2.788378 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                0.022847 & 2.811226 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)               0.017258 & 2.828484 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                 0.029315 & 2.857799 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)               0.028308 & 2.886107 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                0.022656 & 2.908763 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)               0.017737 & 2.926500 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                 0.028827 & 2.955328 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)               0.027179 & 2.982507 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                0.022370 & 3.004877 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)               0.017434 & 3.022311 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                 0.029363 & 3.051674 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)               0.027149 & 3.078823 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                0.022802 & 3.101625 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)               0.017321 & 3.118946 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                 0.029956 & 3.148902 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)               0.031658 & 3.180560 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                0.023062 & 3.203622 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)               0.019903 & 3.223525 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                 0.030479 & 3.254005 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)               0.030293 & 3.284298 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                0.023254 & 3.307552 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)               0.017839 & 3.325392 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                 0.029567 & 3.354958 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)               0.028674 & 3.383632 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                0.022896 & 3.406527 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)               0.017145 & 3.423672 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                 0.029542 & 3.453214 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)               0.030163 & 3.483376 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                0.022991 & 3.506367 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)               0.017155 & 3.523522 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                 0.029688 & 3.553210 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)               0.029018 & 3.582228 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                0.022164 & 3.604393 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)               0.017261 & 3.621653 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                 0.029490 & 3.651144 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)               0.030578 & 3.681722 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                0.022720 & 3.704441 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)               0.017891 & 3.722332 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                 0.030048 & 3.752381 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)               0.027022 & 3.779403 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                0.022232 & 3.801635 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)               0.016977 & 3.818611 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                 0.029408 & 3.848019 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)               0.029104 & 3.877124 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                0.022689 & 3.899813 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)               0.017170 & 3.916984 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                 0.029006 & 3.945990 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)               0.028378 & 3.974367 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                0.023144 & 3.997511 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)               0.018116 & 4.015627 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                0.018057 & 4.033684 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)               0.018431 & 4.052115 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                 0.046815 & 4.098930 f
+  u_exec/U41/ZN (AOI221_X1)                           0.054995 & 4.153926 r
+  u_exec/U197/ZN (NOR4_X1)                            0.009072 & 4.162997 f
+  u_exec/U194/ZN (AOI221_X1)                          0.040109 & 4.203106 r
+  u_exec/U201/ZN (OAI22_X1)                           0.038035 & 4.241141 f
+  u_exec/U200/ZN (NOR3_X1)                            0.053848 & 4.294989 r
+  u_exec/U198/ZN (NOR2_X1)                            0.026973 & 4.321962 f
+  u_decode/U141/ZN (NOR2_X2)                          0.047406 & 4.369368 r
+  u_fetch/U318/ZN (AND2_X1)                           0.065719 & 4.435087 r
+  u_fetch/U14/ZN (INV_X8)                             0.022440 & 4.457527 f
+  u_fetch/U202/ZN (NAND2_X4)                          0.052205 & 4.509732 r
+  u_fetch/U303/ZN (OAI222_X1)                         0.070033 & 4.579765 f
+  u_mmu/U596/Z (XOR2_X1)                              0.046602 & 4.626368 f
+  u_mmu/U597/ZN (NOR2_X1)                             0.020415 & 4.646783 r
+  u_mmu/U598/ZN (NAND4_X1)                            0.028247 & 4.675030 f
+  u_mmu/U599/ZN (NOR4_X1)                             0.069457 & 4.744488 r
+  u_mmu/U196/ZN (NAND3_X1)                            0.042688 & 4.787175 f
+  u_mmu/U200/ZN (INV_X1)                              0.013964 & 4.801140 r
+  u_mmu/U197/ZN (OAI211_X1)                           0.024016 & 4.825155 f
+  u_mmu/U89/ZN (INV_X1)                               0.029586 & 4.854742 r
+  u_mmu/U88/ZN (OAI22_X4)                             0.022848 & 4.877589 f
+  mem_i_rd_o (out)                                    0.026928 & 4.904517 f
+  data arrival time                                              4.904517
+
+  clock sys_clk (rise edge)                           8.000000   8.000000
+  clock network delay (propagated)                    0.000000   8.000000
+  clock reconvergence pessimism                       0.000000   8.000000
+  clock uncertainty                                   -0.100000  7.900000
+  output external delay                               -2.000000  5.900000
+  data required time                                             5.900000
+  ------------------------------------------------------------------------------
+  data required time                                             5.900000
+  data arrival time                                              -4.904517
+  ------------------------------------------------------------------------------
+  slack (MET)                                                    0.995483
+
+
+1
+puts "===== HOLD SLACK ====="
+===== HOLD SLACK =====
+report_timing -delay_type min -significant_digits 6
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-max_paths 1
+	-sort_by slack
+Design : riscv_core
+Version: K-2015.06
+Date   : Sat Dec 26 04:28:54 2026
+****************************************
+
+
+  Startpoint: u_decode/u_regfile/reg_r8_q_reg_5_
+               (rising edge-triggered flip-flop clocked by sys_clk)
+  Endpoint: u_decode/u_regfile/reg_r8_q_reg_5_
+               (rising edge-triggered flip-flop clocked by sys_clk)
+  Last common pin: u_decode/u_regfile/CLKBUF_X2_G1B3I5/Z
+  Path Group: sys_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock sys_clk (rise edge)                           0.000000   0.000000
+  clock network delay (propagated)                    0.128993   0.128993
+  u_decode/u_regfile/reg_r8_q_reg_5_/CK (DFFR_X1)     0.000000   0.128993 r
+  u_decode/u_regfile/reg_r8_q_reg_5_/QN (DFFR_X1)     0.045437 & 0.174431 r
+  u_decode/u_regfile/U2797/ZN (OAI221_X4)             0.029925 & 0.204356 f
+  u_decode/u_regfile/U5994/Z (CLKBUF_X1)              0.014281 & 0.218637 f
+  u_decode/u_regfile/U5995/Z (CLKBUF_X1)              0.015629 & 0.234266 f
+  u_decode/u_regfile/reg_r8_q_reg_5_/D (DFFR_X1)      0.000012 & 0.234278 f
+  data arrival time                                              0.234278
+
+  clock sys_clk (rise edge)                           0.000000   0.000000
+  clock network delay (propagated)                    0.138632   0.138632
+  clock reconvergence pessimism                       -0.009259  0.129373
+  clock uncertainty                                   0.100000   0.229373
+  u_decode/u_regfile/reg_r8_q_reg_5_/CK (DFFR_X1)                0.229373 r
+  library hold time                                   0.004834   0.234208
+  data required time                                             0.234208
+  ------------------------------------------------------------------------------
+  data required time                                             0.234208
+  data arrival time                                              -0.234278
+  ------------------------------------------------------------------------------
+  slack (MET)                                                    0.000071
+
+
+1

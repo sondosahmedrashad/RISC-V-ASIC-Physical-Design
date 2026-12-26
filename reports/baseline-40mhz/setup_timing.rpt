@@ -1,0 +1,1388 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : riscv_core
+Version: L-2016.03-SP1
+Date   : Fri Dec 25 10:00:26 2026
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary_ff1p25v0c
+	Parasitic source    : LPE
+	Parasitic mode      : RealRC
+	Extraction mode     : MIN_MAX
+	Extraction derating : 0/0/0
+
+Information: Percent of Arnoldi-based delays =  3.66%
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_rd_o (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.05 &     4.15 f
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.15 f
+  u_exec/U41/ZN (AOI221_X1)                               0.06 &     4.21 r
+  u_exec/U197/ZN (NOR4_X1)                                0.01 &     4.22 f
+  u_exec/U194/ZN (AOI221_X1)                              0.04 &     4.26 r
+  u_exec/U201/ZN (OAI22_X1)                               0.04 &     4.30 f
+  u_exec/U200/ZN (NOR3_X1)                                0.06 &     4.35 r
+  u_exec/U198/ZN (NOR2_X1)                                0.03 &     4.38 f
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.38 f
+  u_decode/branch_request_i (riscv_decode)                0.00       4.38 f
+  u_decode/U141/ZN (NOR2_X2)                              0.05 &     4.44 r
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.44 r
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.44 r
+  u_fetch/U318/ZN (AND2_X1)                               0.07 &     4.51 r
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.53 f
+  u_fetch/U202/ZN (NAND2_X4)                              0.05 &     4.58 r
+  u_fetch/U303/ZN (OAI222_X1)                             0.07 &     4.65 f
+  u_fetch/icache_pc_o[30] (riscv_fetch)                   0.00       4.65 f
+  u_mmu/fetch_in_pc_i[30] (riscv_mmu)                     0.00       4.65 f
+  u_mmu/U596/Z (XOR2_X1)                                  0.05 &     4.70 f
+  u_mmu/U597/ZN (NOR2_X1)                                 0.02 &     4.72 r
+  u_mmu/U598/ZN (NAND4_X1)                                0.03 &     4.75 f
+  u_mmu/U599/ZN (NOR4_X1)                                 0.07 &     4.82 r
+  u_mmu/U196/ZN (NAND3_X1)                                0.05 &     4.88 f
+  u_mmu/U200/ZN (INV_X1)                                  0.01 &     4.89 r
+  u_mmu/U197/ZN (OAI211_X1)                               0.02 &     4.91 f
+  u_mmu/U89/ZN (INV_X1)                                   0.03 &     4.94 r
+  u_mmu/U88/ZN (OAI22_X4)                                 0.03 &     4.97 f
+  u_mmu/fetch_out_rd_o (riscv_mmu)                        0.00       4.97 f
+  mem_i_rd_o (out)                                        0.03 &     5.00 f
+  data arrival time                                                  5.00
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -5.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                       17.90
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[13]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.06 &     4.17 r
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.17 r
+  u_exec/U41/ZN (AOI221_X1)                               0.02 &     4.19 f
+  u_exec/U197/ZN (NOR4_X1)                                0.04 &     4.23 r
+  u_exec/U194/ZN (AOI221_X1)                              0.01 &     4.25 f
+  u_exec/U201/ZN (OAI22_X1)                               0.06 &     4.30 r
+  u_exec/U200/ZN (NOR3_X1)                                0.03 &     4.33 f
+  u_exec/U198/ZN (NOR2_X1)                                0.06 &     4.39 r
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.39 r
+  u_decode/branch_request_i (riscv_decode)                0.00       4.39 r
+  u_decode/U141/ZN (NOR2_X2)                              0.03 &     4.42 f
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.42 f
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.42 f
+  u_fetch/U318/ZN (AND2_X1)                               0.05 &     4.47 f
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.50 r
+  u_fetch/U202/ZN (NAND2_X4)                              0.06 &     4.56 f
+  u_fetch/U307/ZN (OAI222_X1)                             0.07 &     4.63 r
+  u_fetch/icache_pc_o[13] (riscv_fetch)                   0.00       4.63 r
+  u_mmu/fetch_in_pc_i[13] (riscv_mmu)                     0.00       4.63 r
+  u_mmu/U90/ZN (INV_X1)                                   0.03 &     4.67 f
+  u_mmu/U203/ZN (OAI22_X1)                                0.06 &     4.73 r
+  u_mmu/fetch_out_pc_o[13] (riscv_mmu)                    0.00       4.73 r
+  mem_i_pc_o[13] (out)                                    0.01 &     4.74 r
+  data arrival time                                                  4.74
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.16
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[15]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.05 &     4.15 f
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.15 f
+  u_exec/U41/ZN (AOI221_X1)                               0.06 &     4.21 r
+  u_exec/U197/ZN (NOR4_X1)                                0.01 &     4.22 f
+  u_exec/U194/ZN (AOI221_X1)                              0.04 &     4.26 r
+  u_exec/U201/ZN (OAI22_X1)                               0.04 &     4.30 f
+  u_exec/U200/ZN (NOR3_X1)                                0.06 &     4.35 r
+  u_exec/U198/ZN (NOR2_X1)                                0.03 &     4.38 f
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.38 f
+  u_decode/branch_request_i (riscv_decode)                0.00       4.38 f
+  u_decode/U141/ZN (NOR2_X2)                              0.05 &     4.44 r
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.44 r
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.44 r
+  u_fetch/U318/ZN (AND2_X1)                               0.07 &     4.51 r
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.53 f
+  u_fetch/U202/ZN (NAND2_X4)                              0.05 &     4.58 r
+  u_fetch/U316/ZN (OAI222_X1)                             0.07 &     4.65 f
+  u_fetch/icache_pc_o[15] (riscv_fetch)                   0.00       4.65 f
+  u_mmu/fetch_in_pc_i[15] (riscv_mmu)                     0.00       4.65 f
+  u_mmu/U99/ZN (INV_X1)                                   0.03 &     4.68 r
+  u_mmu/U206/ZN (OAI22_X1)                                0.04 &     4.72 f
+  u_mmu/fetch_out_pc_o[15] (riscv_mmu)                    0.00       4.72 f
+  mem_i_pc_o[15] (out)                                    0.01 &     4.73 f
+  data arrival time                                                  4.73
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.73
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.17
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[17]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.06 &     4.17 r
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.17 r
+  u_exec/U41/ZN (AOI221_X1)                               0.02 &     4.19 f
+  u_exec/U197/ZN (NOR4_X1)                                0.04 &     4.23 r
+  u_exec/U194/ZN (AOI221_X1)                              0.01 &     4.25 f
+  u_exec/U201/ZN (OAI22_X1)                               0.06 &     4.30 r
+  u_exec/U200/ZN (NOR3_X1)                                0.03 &     4.33 f
+  u_exec/U198/ZN (NOR2_X1)                                0.06 &     4.39 r
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.39 r
+  u_decode/branch_request_i (riscv_decode)                0.00       4.39 r
+  u_decode/U141/ZN (NOR2_X2)                              0.03 &     4.42 f
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.42 f
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.42 f
+  u_fetch/U318/ZN (AND2_X1)                               0.05 &     4.47 f
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.50 r
+  u_fetch/U202/ZN (NAND2_X4)                              0.06 &     4.56 f
+  u_fetch/U312/ZN (OAI222_X2)                             0.06 &     4.62 r
+  u_fetch/icache_pc_o[17] (riscv_fetch)                   0.00       4.62 r
+  u_mmu/fetch_in_pc_i[17] (riscv_mmu)                     0.00       4.62 r
+  u_mmu/U36/ZN (INV_X1)                                   0.03 &     4.65 f
+  u_mmu/U209/ZN (OAI22_X1)                                0.05 &     4.70 r
+  u_mmu/fetch_out_pc_o[17] (riscv_mmu)                    0.00       4.70 r
+  mem_i_pc_o[17] (out)                                    0.01 &     4.71 r
+  data arrival time                                                  4.71
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.19
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[14]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.06 &     4.17 r
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.17 r
+  u_exec/U41/ZN (AOI221_X1)                               0.02 &     4.19 f
+  u_exec/U197/ZN (NOR4_X1)                                0.04 &     4.23 r
+  u_exec/U194/ZN (AOI221_X1)                              0.01 &     4.25 f
+  u_exec/U201/ZN (OAI22_X1)                               0.06 &     4.30 r
+  u_exec/U200/ZN (NOR3_X1)                                0.03 &     4.33 f
+  u_exec/U198/ZN (NOR2_X1)                                0.06 &     4.39 r
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.39 r
+  u_decode/branch_request_i (riscv_decode)                0.00       4.39 r
+  u_decode/U141/ZN (NOR2_X2)                              0.03 &     4.42 f
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.42 f
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.42 f
+  u_fetch/U318/ZN (AND2_X1)                               0.05 &     4.47 f
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.50 r
+  u_fetch/U202/ZN (NAND2_X4)                              0.06 &     4.56 f
+  u_fetch/U317/ZN (OAI222_X4)                             0.07 &     4.63 r
+  u_fetch/icache_pc_o[14] (riscv_fetch)                   0.00       4.63 r
+  u_mmu/fetch_in_pc_i[14] (riscv_mmu)                     0.00       4.63 r
+  u_mmu/U98/ZN (INV_X1)                                   0.01 &     4.64 f
+  u_mmu/U205/ZN (OAI22_X1)                                0.06 &     4.70 r
+  u_mmu/fetch_out_pc_o[14] (riscv_mmu)                    0.00       4.70 r
+  mem_i_pc_o[14] (out)                                    0.01 &     4.71 r
+  data arrival time                                                  4.71
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.19
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[30]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.05 &     4.15 f
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.15 f
+  u_exec/U41/ZN (AOI221_X1)                               0.06 &     4.21 r
+  u_exec/U197/ZN (NOR4_X1)                                0.01 &     4.22 f
+  u_exec/U194/ZN (AOI221_X1)                              0.04 &     4.26 r
+  u_exec/U201/ZN (OAI22_X1)                               0.04 &     4.30 f
+  u_exec/U200/ZN (NOR3_X1)                                0.06 &     4.35 r
+  u_exec/U198/ZN (NOR2_X1)                                0.03 &     4.38 f
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.38 f
+  u_decode/branch_request_i (riscv_decode)                0.00       4.38 f
+  u_decode/U141/ZN (NOR2_X2)                              0.05 &     4.44 r
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.44 r
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.44 r
+  u_fetch/U318/ZN (AND2_X1)                               0.07 &     4.51 r
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.53 f
+  u_fetch/U202/ZN (NAND2_X4)                              0.05 &     4.58 r
+  u_fetch/U303/ZN (OAI222_X1)                             0.07 &     4.65 f
+  u_fetch/icache_pc_o[30] (riscv_fetch)                   0.00       4.65 f
+  u_mmu/fetch_in_pc_i[30] (riscv_mmu)                     0.00       4.65 f
+  u_mmu/U245/ZN (INV_X1)                                  0.03 &     4.69 r
+  u_mmu/U244/ZN (OAI22_X1)                                0.02 &     4.70 f
+  u_mmu/fetch_out_pc_o[30] (riscv_mmu)                    0.00       4.70 f
+  mem_i_pc_o[30] (out)                                    0.00 &     4.70 f
+  data arrival time                                                  4.70
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.20
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[20]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.05 &     4.15 f
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.15 f
+  u_exec/U41/ZN (AOI221_X1)                               0.06 &     4.21 r
+  u_exec/U197/ZN (NOR4_X1)                                0.01 &     4.22 f
+  u_exec/U194/ZN (AOI221_X1)                              0.04 &     4.26 r
+  u_exec/U201/ZN (OAI22_X1)                               0.04 &     4.30 f
+  u_exec/U200/ZN (NOR3_X1)                                0.06 &     4.35 r
+  u_exec/U198/ZN (NOR2_X1)                                0.03 &     4.38 f
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.38 f
+  u_decode/branch_request_i (riscv_decode)                0.00       4.38 f
+  u_decode/U141/ZN (NOR2_X2)                              0.05 &     4.44 r
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.44 r
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.44 r
+  u_fetch/U318/ZN (AND2_X1)                               0.07 &     4.51 r
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.53 f
+  u_fetch/U202/ZN (NAND2_X4)                              0.05 &     4.58 r
+  u_fetch/U314/ZN (OAI222_X2)                             0.05 &     4.64 f
+  u_fetch/icache_pc_o[20] (riscv_fetch)                   0.00       4.64 f
+  u_mmu/fetch_in_pc_i[20] (riscv_mmu)                     0.00       4.64 f
+  u_mmu/U38/ZN (INV_X1)                                   0.03 &     4.67 r
+  u_mmu/U214/ZN (OAI22_X1)                                0.03 &     4.70 f
+  u_mmu/fetch_out_pc_o[20] (riscv_mmu)                    0.00       4.70 f
+  mem_i_pc_o[20] (out)                                    0.00 &     4.70 f
+  data arrival time                                                  4.70
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.20
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[19]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.05 &     4.15 f
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.15 f
+  u_exec/U41/ZN (AOI221_X1)                               0.06 &     4.21 r
+  u_exec/U197/ZN (NOR4_X1)                                0.01 &     4.22 f
+  u_exec/U194/ZN (AOI221_X1)                              0.04 &     4.26 r
+  u_exec/U201/ZN (OAI22_X1)                               0.04 &     4.30 f
+  u_exec/U200/ZN (NOR3_X1)                                0.06 &     4.35 r
+  u_exec/U198/ZN (NOR2_X1)                                0.03 &     4.38 f
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.38 f
+  u_decode/branch_request_i (riscv_decode)                0.00       4.38 f
+  u_decode/U141/ZN (NOR2_X2)                              0.05 &     4.44 r
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.44 r
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.44 r
+  u_fetch/U318/ZN (AND2_X1)                               0.07 &     4.51 r
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.53 f
+  u_fetch/U202/ZN (NAND2_X4)                              0.05 &     4.58 r
+  u_fetch/U315/ZN (OAI222_X2)                             0.05 &     4.64 f
+  u_fetch/icache_pc_o[19] (riscv_fetch)                   0.00       4.64 f
+  u_mmu/fetch_in_pc_i[19] (riscv_mmu)                     0.00       4.64 f
+  u_mmu/U39/ZN (INV_X1)                                   0.03 &     4.67 r
+  u_mmu/U212/ZN (OAI22_X1)                                0.03 &     4.70 f
+  u_mmu/fetch_out_pc_o[19] (riscv_mmu)                    0.00       4.70 f
+  mem_i_pc_o[19] (out)                                    0.00 &     4.70 f
+  data arrival time                                                  4.70
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.20
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[18]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.05 &     4.15 f
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.15 f
+  u_exec/U41/ZN (AOI221_X1)                               0.06 &     4.21 r
+  u_exec/U197/ZN (NOR4_X1)                                0.01 &     4.22 f
+  u_exec/U194/ZN (AOI221_X1)                              0.04 &     4.26 r
+  u_exec/U201/ZN (OAI22_X1)                               0.04 &     4.30 f
+  u_exec/U200/ZN (NOR3_X1)                                0.06 &     4.35 r
+  u_exec/U198/ZN (NOR2_X1)                                0.03 &     4.38 f
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.38 f
+  u_decode/branch_request_i (riscv_decode)                0.00       4.38 f
+  u_decode/U141/ZN (NOR2_X2)                              0.05 &     4.44 r
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.44 r
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.44 r
+  u_fetch/U318/ZN (AND2_X1)                               0.07 &     4.51 r
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.53 f
+  u_fetch/U202/ZN (NAND2_X4)                              0.05 &     4.58 r
+  u_fetch/U311/ZN (OAI222_X2)                             0.05 &     4.63 f
+  u_fetch/icache_pc_o[18] (riscv_fetch)                   0.00       4.63 f
+  u_mmu/fetch_in_pc_i[18] (riscv_mmu)                     0.00       4.63 f
+  u_mmu/U35/ZN (INV_X1)                                   0.03 &     4.66 r
+  u_mmu/U211/ZN (OAI22_X1)                                0.03 &     4.69 f
+  u_mmu/fetch_out_pc_o[18] (riscv_mmu)                    0.00       4.69 f
+  mem_i_pc_o[18] (out)                                    0.00 &     4.70 f
+  data arrival time                                                  4.70
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.20
+
+
+  Startpoint: mem_d_resp_tag_i[7]
+              (input port clocked by sys_clk)
+  Endpoint: mem_i_pc_o[16]
+            (output port clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.00       0.00
+  input external delay                                    2.00       2.00 f
+  mem_d_resp_tag_i[7] (in)                                0.00       2.00 f
+  u_arb/outport_resp_tag_i[7] (riscv_mmu_arb)             0.00       2.00 f
+  u_arb/U107/ZN (NAND3_X1)                                0.07 &     2.07 r
+  u_arb/U106/ZN (INV_X1)                                  0.01 &     2.08 f
+  u_arb/U104/ZN (NOR2_X1)                                 0.03 &     2.11 r
+  u_arb/inport_cpu_ack_o (riscv_mmu_arb)                  0.00       2.11 r
+  u_mmu/lsu_out_ack_i (riscv_mmu)                         0.00       2.11 r
+  u_mmu/lsu_in_ack_o (riscv_mmu)                          0.00       2.11 r
+  u_lsu/mem_ack_i (riscv_lsu)                             0.00       2.11 r
+  u_lsu/U442/ZN (NAND2_X1)                                0.03 &     2.14 f
+  u_lsu/U5/ZN (INV_X2)                                    0.03 &     2.17 r
+  u_lsu/U109/ZN (AND2_X1)                                 0.07 &     2.25 r
+  u_lsu/writeback_idx_o[1] (riscv_lsu)                    0.00       2.25 r
+  u_decode/writeback_mem_idx_i[1] (riscv_decode)          0.00       2.25 r
+  u_decode/U970/ZN (INV_X1)                               0.04 &     2.28 f
+  u_decode/U1076/ZN (OAI22_X1)                            0.02 &     2.31 r
+  u_decode/U1080/ZN (NAND3_X1)                            0.02 &     2.33 f
+  u_decode/U1083/ZN (NOR3_X2)                             0.06 &     2.39 r
+  u_decode/U150/ZN (NAND3_X4)                             0.08 &     2.47 f
+  u_decode/U203/ZN (OAI221_X2)                            0.05 &     2.52 r
+  u_decode/opcode_ra_operand_o[0] (riscv_decode)          0.00       2.52 r
+  U173/Z (BUF_X4)                                         0.04 &     2.56 r
+  U174/ZN (INV_X8)                                        0.05 &     2.62 f
+  u_exec/opcode_ra_operand_i[0] (riscv_exec)              0.00       2.62 f
+  u_exec/sub_295_C334/B[0] (riscv_exec_DW01_sub_0)        0.00       2.62 f
+  u_exec/sub_295_C334/U94/ZN (NOR2_X1)                    0.03 &     2.65 r
+  u_exec/sub_295_C334/U93/ZN (AND2_X1)                    0.02 &     2.67 r
+  u_exec/sub_295_C334/U92/ZN (OAI22_X1)                   0.02 &     2.69 f
+  u_exec/sub_295_C334/U91/ZN (OR2_X1)                     0.03 &     2.72 f
+  u_exec/sub_295_C334/U90/ZN (AOI22_X1)                   0.03 &     2.74 r
+  u_exec/sub_295_C334/U89/ZN (AND2_X1)                    0.02 &     2.77 r
+  u_exec/sub_295_C334/U88/ZN (OAI22_X1)                   0.02 &     2.79 f
+  u_exec/sub_295_C334/U87/ZN (OR2_X1)                     0.03 &     2.82 f
+  u_exec/sub_295_C334/U86/ZN (AOI22_X1)                   0.03 &     2.84 r
+  u_exec/sub_295_C334/U85/ZN (AND2_X1)                    0.02 &     2.87 r
+  u_exec/sub_295_C334/U84/ZN (OAI22_X1)                   0.02 &     2.88 f
+  u_exec/sub_295_C334/U83/ZN (OR2_X1)                     0.03 &     2.91 f
+  u_exec/sub_295_C334/U82/ZN (AOI22_X1)                   0.03 &     2.94 r
+  u_exec/sub_295_C334/U81/ZN (AND2_X1)                    0.02 &     2.96 r
+  u_exec/sub_295_C334/U80/ZN (OAI22_X1)                   0.02 &     2.98 f
+  u_exec/sub_295_C334/U79/ZN (OR2_X1)                     0.03 &     3.01 f
+  u_exec/sub_295_C334/U78/ZN (AOI22_X1)                   0.03 &     3.04 r
+  u_exec/sub_295_C334/U77/ZN (AND2_X1)                    0.02 &     3.06 r
+  u_exec/sub_295_C334/U76/ZN (OAI22_X1)                   0.02 &     3.08 f
+  u_exec/sub_295_C334/U75/ZN (OR2_X1)                     0.03 &     3.10 f
+  u_exec/sub_295_C334/U74/ZN (AOI22_X1)                   0.03 &     3.13 r
+  u_exec/sub_295_C334/U73/ZN (AND2_X1)                    0.02 &     3.15 r
+  u_exec/sub_295_C334/U72/ZN (OAI22_X1)                   0.02 &     3.17 f
+  u_exec/sub_295_C334/U71/ZN (OR2_X1)                     0.03 &     3.20 f
+  u_exec/sub_295_C334/U70/ZN (AOI22_X1)                   0.03 &     3.23 r
+  u_exec/sub_295_C334/U69/ZN (AND2_X1)                    0.02 &     3.26 r
+  u_exec/sub_295_C334/U68/ZN (OAI22_X1)                   0.02 &     3.28 f
+  u_exec/sub_295_C334/U67/ZN (OR2_X1)                     0.03 &     3.31 f
+  u_exec/sub_295_C334/U66/ZN (AOI22_X1)                   0.03 &     3.34 r
+  u_exec/sub_295_C334/U65/ZN (AND2_X1)                    0.02 &     3.36 r
+  u_exec/sub_295_C334/U64/ZN (OAI22_X1)                   0.02 &     3.38 f
+  u_exec/sub_295_C334/U63/ZN (OR2_X1)                     0.03 &     3.41 f
+  u_exec/sub_295_C334/U62/ZN (AOI22_X1)                   0.03 &     3.44 r
+  u_exec/sub_295_C334/U61/ZN (AND2_X1)                    0.02 &     3.46 r
+  u_exec/sub_295_C334/U60/ZN (OAI22_X1)                   0.02 &     3.48 f
+  u_exec/sub_295_C334/U59/ZN (OR2_X1)                     0.03 &     3.51 f
+  u_exec/sub_295_C334/U58/ZN (AOI22_X1)                   0.03 &     3.54 r
+  u_exec/sub_295_C334/U57/ZN (AND2_X1)                    0.02 &     3.56 r
+  u_exec/sub_295_C334/U56/ZN (OAI22_X1)                   0.02 &     3.58 f
+  u_exec/sub_295_C334/U55/ZN (OR2_X1)                     0.03 &     3.61 f
+  u_exec/sub_295_C334/U54/ZN (AOI22_X1)                   0.03 &     3.64 r
+  u_exec/sub_295_C334/U53/ZN (AND2_X1)                    0.02 &     3.66 r
+  u_exec/sub_295_C334/U52/ZN (OAI22_X1)                   0.02 &     3.67 f
+  u_exec/sub_295_C334/U51/ZN (OR2_X1)                     0.03 &     3.70 f
+  u_exec/sub_295_C334/U50/ZN (AOI22_X1)                   0.03 &     3.73 r
+  u_exec/sub_295_C334/U49/ZN (AND2_X1)                    0.02 &     3.76 r
+  u_exec/sub_295_C334/U48/ZN (OAI22_X1)                   0.02 &     3.78 f
+  u_exec/sub_295_C334/U47/ZN (OR2_X1)                     0.03 &     3.81 f
+  u_exec/sub_295_C334/U46/ZN (AOI22_X1)                   0.03 &     3.83 r
+  u_exec/sub_295_C334/U45/ZN (AND2_X1)                    0.02 &     3.86 r
+  u_exec/sub_295_C334/U44/ZN (OAI22_X1)                   0.02 &     3.87 f
+  u_exec/sub_295_C334/U43/ZN (OR2_X1)                     0.03 &     3.90 f
+  u_exec/sub_295_C334/U42/ZN (AOI22_X1)                   0.03 &     3.93 r
+  u_exec/sub_295_C334/U41/ZN (AND2_X1)                    0.02 &     3.95 r
+  u_exec/sub_295_C334/U40/ZN (OAI22_X1)                   0.02 &     3.97 f
+  u_exec/sub_295_C334/U39/ZN (OR2_X1)                     0.03 &     4.00 f
+  u_exec/sub_295_C334/U38/ZN (AOI22_X1)                   0.03 &     4.03 r
+  u_exec/sub_295_C334/U37/ZN (AND2_X1)                    0.02 &     4.05 r
+  u_exec/sub_295_C334/U36/ZN (OAI22_X1)                   0.02 &     4.07 f
+  u_exec/sub_295_C334/U35/ZN (NOR2_X1)                    0.02 &     4.09 r
+  u_exec/sub_295_C334/U34/ZN (OAI22_X1)                   0.02 &     4.10 f
+  u_exec/sub_295_C334/U2_31/S (FA_X1)                     0.05 &     4.15 f
+  u_exec/sub_295_C334/DIFF[31] (riscv_exec_DW01_sub_0)
+                                                          0.00       4.15 f
+  u_exec/U41/ZN (AOI221_X1)                               0.06 &     4.21 r
+  u_exec/U197/ZN (NOR4_X1)                                0.01 &     4.22 f
+  u_exec/U194/ZN (AOI221_X1)                              0.04 &     4.26 r
+  u_exec/U201/ZN (OAI22_X1)                               0.04 &     4.30 f
+  u_exec/U200/ZN (NOR3_X1)                                0.06 &     4.35 r
+  u_exec/U198/ZN (NOR2_X1)                                0.03 &     4.38 f
+  u_exec/branch_request_o (riscv_exec)                    0.00       4.38 f
+  u_decode/branch_request_i (riscv_decode)                0.00       4.38 f
+  u_decode/U141/ZN (NOR2_X2)                              0.05 &     4.44 r
+  u_decode/fetch_branch_o (riscv_decode)                  0.00       4.44 r
+  u_fetch/fetch_branch_i (riscv_fetch)                    0.00       4.44 r
+  u_fetch/U318/ZN (AND2_X1)                               0.07 &     4.51 r
+  u_fetch/U14/ZN (INV_X8)                                 0.03 &     4.53 f
+  u_fetch/U202/ZN (NAND2_X4)                              0.05 &     4.58 r
+  u_fetch/U313/ZN (OAI222_X2)                             0.05 &     4.63 f
+  u_fetch/icache_pc_o[16] (riscv_fetch)                   0.00       4.63 f
+  u_mmu/fetch_in_pc_i[16] (riscv_mmu)                     0.00       4.63 f
+  u_mmu/U37/ZN (INV_X1)                                   0.03 &     4.66 r
+  u_mmu/U208/ZN (OAI22_X1)                                0.03 &     4.69 f
+  u_mmu/fetch_out_pc_o[16] (riscv_mmu)                    0.00       4.69 f
+  mem_i_pc_o[16] (out)                                    0.00 &     4.69 f
+  data arrival time                                                  4.69
+
+  clock sys_clk (rise edge)                              25.00      25.00
+  clock network delay (propagated)                        0.00      25.00
+  clock uncertainty                                      -0.10      24.90
+  output external delay                                  -2.00      22.90
+  data required time                                                22.90
+  --------------------------------------------------------------------------
+  data required time                                                22.90
+  data arrival time                                                 -4.69
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.21
+
+
+1

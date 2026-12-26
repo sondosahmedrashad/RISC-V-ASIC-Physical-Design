@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : riscv_core
+Version: L-2016.03-SP1
+Date   : Sat Dec 26 04:34:26 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary_ff1p25v0c (File: <NANGATE_ROOT>/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ff1p25v0c.db)
+
+Number of ports:                          266
+Number of nets:                          1659
+Number of cells:                          331
+Number of combinational cells:            323
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        283
+Number of references:                      22
+
+Combinational area:              32112.317972
+Buf/Inv area:                     6197.533901
+Noncombinational area:           12613.720399
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 44726.038371
+Total area:                 undefined
+1

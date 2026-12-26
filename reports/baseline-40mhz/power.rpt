@@ -1,0 +1,57 @@
+Warning: The following library cells don't have power description:TAP   (PWR-682)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : riscv_core
+Version: L-2016.03-SP1
+Date   : Fri Dec 25 10:00:21 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary_ff1p25v0c (File: <NANGATE_ROOT>/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ff1p25v0c.db)
+
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary_ff1p25v0c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+riscv_core             5K_hvratio_1_1    NangateOpenCellLibrary_ff1p25v0c
+
+
+Global Operating Voltage = 1.25 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+  Cell Internal Power  =   1.1130 mW   (76%)
+  Net Switching Power  = 345.9433 uW   (24%)
+                         ---------
+Total Dynamic Power    =   1.4590 mW  (100%)
+
+Cell Leakage Power     =   3.0984 mW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network    122.7628          258.8409        2.5394e+04          406.9980  (   8.93%)
+register         947.9511            5.9473        6.4441e+05        1.5983e+03  (  35.07%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational     42.3123           81.1553        2.4286e+06        2.5520e+03  (  56.00%)
+--------------------------------------------------------------------------------------------------
+Total          1.1130e+03 uW       345.9435 uW     3.0984e+06 nW     4.5573e+03 uW
+1

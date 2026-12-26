@@ -1,0 +1,16 @@
+*.db
+*.lib
+*.spef*
+*.gds
+*.ddc
+*.vcd
+*.log
+*.session/
+*.zip
+*.tar.gz
+.env*
+.synopsys*
+work/
+output*/
+riscv_core/
+.DS_Store
